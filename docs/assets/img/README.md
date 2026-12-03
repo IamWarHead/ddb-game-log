@@ -28,7 +28,7 @@ Pages include the images below via `{% include screenshot.html src="<name>.png" 
 | `statistics-luck-2.png` | Statistics, Luck tab scrolled down: luck awards (switch on) and the d20 distribution | features/statistics |
 | `statistics-settings.png` | Statistics, Settings tab | features/statistics |
 | `statistics-player-button.png` | The "My dice statistics" button next to the chat input (player view) | features/statistics |
-| `statistics-player.png` | The player's "My statistics" window | features/statistics |
+| `statistics-player.png` | The player's "My statistics" window: slim gradient title bar with the tabs under it | features/statistics |
 | `statistics-recap-card.png` | A session recap card in Foundry chat | features/statistics |
 | `statistics-recap-discord.png` | The session recap embed in a Discord channel | features/statistics |
 | `statistics-sessions-recap.png` | Statistics, Sessions tab scrolled down: Current session and Session recap | features/statistics |
@@ -36,6 +36,15 @@ Pages include the images below via `{% include screenshot.html src="<name>.png" 
 | `statistics-import.png` | Statistics, Settings tab, "Import and export" section (export, from D&D Beyond, from file) | features/statistics |
 | `sidebar-button.png` | The sidebar tab column with the dragon button above the Settings tab | first-steps |
 | `general-page.png` | Gamelog Config, General page | features/rolls-and-chat-cards |
+| `party-panel-detailed.png` | The party panel, Detailed view, with 3–5 characters: HP bars, AC, a condition, exhaustion; one character Bloodied or Low HP | features/party-panel |
+| `party-panel-settings.png` | Gamelog Config, Characters page, Party panel section (top part: switch, members, order, low HP) | features/party-panel |
+| `party-panel-button.png` | The chat input's buttons with the Party panel button (and, as a player, My dice statistics after it) | features/party-panel |
+| `party-panel-players-settings.png` | Gamelog Config, Characters page, Party panel section, Players part: **Players see the other characters** on, **Other characters' HP** and **Players also see** with a few items ticked | features/party-panel |
+| `party-panel-compact.png` | The party panel, Compact view, with the summary chips in the header | features/party-panel |
+| `party-panel-combat.png` | The party panel during a combat, Order set to Initiative order, the active character with the blue ring and turn marker | features/party-panel |
+| `party-strip.png` | The on-screen strip at the top of the canvas, outside combat; one character Down with death saves if possible | features/party-panel |
+| `party-strip-combat.png` | The on-screen strip during a combat: initiative order, initiative values on the portraits, the active character highlighted; the combat tracker visible next to it | features/party-panel |
+| `party-panel-player.png` | The party panel as a player (or the GM's Player view), other characters' HP shown as a state, own character marked You | features/party-panel |
 | `legendary-patrons.png` | Gamelog Config, Legendary Patrons page with a few names on the list | features/legendary-patrons |
 | `integrations.png` | Gamelog Config, Integrations page | integrations |
 | `debug-panel.png` | Gamelog Config, Debug panel | troubleshooting |

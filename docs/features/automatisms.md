@@ -1,7 +1,7 @@
 ---
 title: Automatisms (experimental)
 parent: Features
-nav_order: 7
+nav_order: 8
 ---
 
 # Automatisms (experimental)

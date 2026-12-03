@@ -28,6 +28,8 @@ These values are synced: hit points (current, maximum and temporary), armour cla
 
 The settings are in **Gamelog Config → Characters**, in the **Character updater** section: one switch for the whole feature, and one checkbox per value in the list above. Everything is on by default, so turn off what you keep track of yourself.
 
+To see the whole party's values at once, open the [party panel]({{ '/features/party-panel.html' | relative_url }}).
+
 ### If you use ddb-importer's dynamic sync
 
 ddb-importer can push Foundry changes back to D&D Beyond. With both features on for the same character, every update Gamelog brings over is sent straight back, which doubles the traffic to D&D Beyond and can overwrite a newer value there.

@@ -1,7 +1,7 @@
 ---
 title: Statistics (experimental)
 parent: Features
-nav_order: 8
+nav_order: 9
 ---
 
 # Statistics (experimental)
@@ -96,6 +96,8 @@ Monsters and other players' private rolls never show.
 {% include screenshot.html src="statistics-player-button.png" alt="The My dice statistics button next to the chat input" %}
 
 {% include screenshot.html src="statistics-player.png" alt="The player's own statistics window" %}
+
+The window has the party panel's slim title bar with the tabs under it: drag the bar to move it, drag the grip in the bottom-right corner to resize it, and click **✕** to close it. The [party panel]({{ '/features/party-panel.html' | relative_url }})'s **Session stats** button opens it on the **Sessions** tab.
 
 It runs on the GM's PRO membership, players do not need one. Without PRO the button is not shown.
 
