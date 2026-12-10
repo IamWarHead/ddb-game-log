@@ -42,9 +42,16 @@ Pages include the images below via `{% include screenshot.html src="<name>.png" 
 | `party-panel-players-settings.png` | Gamelog Config, Characters page, Party panel section, Players part: **Players see the other characters** on, **Other characters' HP** and **Players also see** with a few items ticked | features/party-panel |
 | `party-panel-compact.png` | The party panel, Compact view, with the summary chips in the header | features/party-panel |
 | `party-panel-combat.png` | The party panel during a combat, Order set to Initiative order, the active character with the blue ring and turn marker | features/party-panel |
-| `party-strip.png` | The on-screen strip at the top of the canvas, outside combat; one character Down with death saves if possible | features/party-panel |
-| `party-strip-combat.png` | The on-screen strip during a combat: initiative order, initiative values on the portraits, the active character highlighted; the combat tracker visible next to it | features/party-panel |
+| `party-strip.png` | The on-screen strip at the top of the canvas, outside combat, with armor class, condition icons and character names on the tiles; one character Down with death saves; the lock and hide buttons shown on hover | features/party-panel |
+| `party-strip-combat.png` | The on-screen strip during a combat: initiative order, initiative values on the tiles, the active character highlighted, with armor class, condition icons and character names on the tiles | features/party-panel |
 | `party-panel-player.png` | The party panel as a player (or the GM's Player view), other characters' HP shown as a state, own character marked You | features/party-panel |
+| `party-request-form.png` | The party panel with the **Ask for a group roll** form open: a Dexterity save chosen, DC 15, Result **Group check**, all characters ticked, **Post a roll request in chat** ticked | features/party-panel |
+| `party-request-card.png` | An open group roll card above the list: one character Passed, one Failed, one Not rolled yet, summary line and the **Closes in** timer, with the Ask in chat, Close and Discard buttons | features/party-panel |
+| `party-request-manual.png` | A card with a character's typed-result fields (Total, d20) open, another character showing **New roll** with the replacement buttons, and the **Other rolls** list | features/party-panel |
+| `party-request-chat.png` | A roll request in Foundry chat in the Gamelog card look (Roll Request title, the asked characters as chips, dnd5e's roll button) | features/party-panel |
+| `party-request-ask-party.png` | A spell or item card with a saving throw and the GM's **Ask the party: Dexterity save** button under the save button | features/party-panel |
+| `party-request-popup.png` | The **Roll request** window as a player sees it, with the **Roll for …** and **Later** buttons, over the canvas | features/party-panel |
+| `statistics-group-rolls.png` | Statistics, Checks & saves tab scrolled to the **Group checks and saves** section: pass rates per roll | features/statistics |
 | `legendary-patrons.png` | Gamelog Config, Legendary Patrons page with a few names on the list | features/legendary-patrons |
 | `integrations.png` | Gamelog Config, Integrations page | integrations |
 | `debug-panel.png` | Gamelog Config, Debug panel | troubleshooting |

@@ -26,7 +26,7 @@ Changes to a linked D&D Beyond character, and its conditions, are brought into t
 
 These values are synced: hit points (current, maximum and temporary), armour class, exhaustion, inspiration, death saves, experience points, class levels, conditions, resistances, immunities, vulnerabilities and condition immunities.
 
-The settings are in **Gamelog Config → Characters**, in the **Character updater** section: one switch for the whole feature, and one checkbox per value in the list above. Everything is on by default, so turn off what you keep track of yourself.
+The settings are in **Gamelog Config → Characters**, in the **Character updater** section: one switch for the whole feature, and a drop-down with one checkbox per value in the list above, with **All** and **None** buttons. Everything is on by default, so untick what you keep track of yourself.
 
 To see the whole party's values at once, open the [party panel]({{ '/features/party-panel.html' | relative_url }}).
 
