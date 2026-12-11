@@ -8,7 +8,7 @@ nav_order: 5
 
 **Tier:** PRO. The panel follows the [character sync]({{ '/features/character-sync.html' | relative_url }}). Players need no membership: the GM's applies to the whole world.
 
-The party panel is a window with the whole party at a glance: hit points, temporary hit points, armor class, conditions, death saves, exhaustion and inspiration, live from the actors. An optional **on-screen strip** shows the party's portraits and HP over the canvas, without a window, and follows Foundry's combat tracker. The GM can also ask the party for a roll and follow the results on a card, see [Group rolls](#group-rolls).
+The party panel is a window with the whole party at a glance: hit points, temporary hit points, armor class, conditions, death saves, exhaustion and inspiration, live from the actors. An optional **on-screen strip** shows the party's portraits and HP over the canvas, without a window, and follows Foundry's combat tracker. The GM can also ask the party for a roll and follow the results on a card, see [Group rolls](#group-rolls), and the panel keeps track of the concentration saves owed after damage, see [Concentration desk](#concentration-desk).
 
 {% include screenshot.html src="party-panel-detailed.png" alt="The party panel, Detailed view, with hit points, AC, conditions and exhaustion for each character" %}
 
@@ -221,6 +221,36 @@ Players never see the DC, the card or anyone's total. Two settings let them know
 
 Closed requests count as pass rates per roll in the **Group checks and saves** section of **Statistics → Checks & saves**, for all sessions and the latest one, see [Statistics]({{ '/features/statistics.html' | relative_url }}). They are kept in the statistics export, and players do not see them.
 
+## Concentration desk {#concentration-desk}
+
+When a party member who is concentrating on a spell takes damage, a row appears in the **Concentration** section at the top of the GM's panel: who, which spell, the DC and whether the Constitution save is in yet. Like group rolls it works with saves rolled on D&D Beyond, in Foundry or with physical dice. Only the GM sees the desk.
+
+| On the row | What it shows |
+| --- | --- |
+| Name · concentrating on Bless | The character and the spell. Hover it for the damage taken |
+| DC | Half the damage, at least 10 and at most 30, or dnd5e's own DC for the actor |
+| Total | The save's total and where it came from (D&D Beyond, Foundry or typed); hover it for the d20 and the modifier. **awaiting save** until it is in |
+| ✓ / ✗ | **Kept concentration** or **Lost concentration** |
+
+Every hit is its own save, as in the rules: two hits add two rows. The next Constitution save of that character fills the oldest open row; a save rolled up to 30 seconds before the damage arrived counts too, as D&D Beyond can sync the hit points later than the roll. A save fills one row only. With advantage or disadvantage the kept die counts.
+
+{% include screenshot.html src="party-concentration-desk.png" alt="The Concentration section of the party panel with a passed and an awaited save" %}
+
+| Button | What it does |
+| --- | --- |
+| Ask for the save (dnd5e prompt) | Whispers dnd5e's concentration save prompt to the character's owners. Shown while the save is awaited |
+| Total, d20 and ✓ | Type the result of physical dice |
+| Thumbs up / Thumbs down | Count the save as passed or failed whatever the total; click again to undo |
+| Clear | Back to awaiting the save, for example when the wrong roll was taken |
+| End concentration | After a failed save: ends the concentration in Foundry and removes the row |
+| ✕ Dismiss | Removes the row |
+
+Rows of a character who stopped concentrating, because dnd5e, Midi-QoL or the GM ended it, drop off by themselves. Damage that dnd5e marks as not challenging concentration adds no row.
+
+### What players see {#concentration-players}
+
+Players never see the desk, the DC or the total. With **Pop up requests for players** on, a player gets a **Concentration save** window when one of their characters (or one no player owns) owes a save: "Mira took damage while concentrating on Bless." They roll it on D&D Beyond as usual, or with **Roll for …** right in Foundry; **Later** closes the window. It closes by itself once the save is in, the row is dismissed or the concentration ended.
+
 ## Settings
 
 All in **Gamelog Config → Characters → Party panel** (GM only).
@@ -243,7 +273,8 @@ All in **Gamelog Config → Characters → Party panel** (GM only).
 | During combat | See [During combat](#during-combat) | |
 | Close requests after | A group roll closes by itself after 1, 2, 5, 10, 15, 30 or 60 minutes, or **Never (close by hand)**, and goes into the statistics, see [Group rolls](#group-rolls) | Never |
 | Players see open requests | Players see which roll is asked of their own characters and whether it is in, see [What players see](#group-rolls-players) | Off |
-| Pop up requests for players | Players get a window when a request asks for one of their characters, see [What players see](#group-rolls-players) | Off |
+| Pop up requests for players | Players get a window when a request or a concentration save asks for one of their characters, see [What players see](#group-rolls-players) | Off |
+| Concentration desk | A row on your panel for each concentration save owed after damage, see [Concentration desk](#concentration-desk) | On |
 | On-screen position | **Reset position** puts the strip back on the chosen edge | |
 
 Settings with a list of choices (members, columns, what players also see, the tile items) are drop-downs: click to open the list, tick what you want, or use **All** and **None**.

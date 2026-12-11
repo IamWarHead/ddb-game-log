@@ -51,6 +51,7 @@ Pages include the images below via `{% include screenshot.html src="<name>.png" 
 | `party-request-chat.png` | A roll request in Foundry chat in the Gamelog card look (Roll Request title, the asked characters as chips, dnd5e's roll button) | features/party-panel |
 | `party-request-ask-party.png` | A spell or item card with a saving throw and the GM's **Ask the party: Dexterity save** button under the save button | features/party-panel |
 | `party-request-popup.png` | The **Roll request** window as a player sees it, with the **Roll for …** and **Later** buttons, over the canvas | features/party-panel |
+| `party-concentration-desk.png` | The **Concentration** section of the GM's party panel with a passed save and an awaited one | features/party-panel |
 | `statistics-group-rolls.png` | Statistics, Checks & saves tab scrolled to the **Group checks and saves** section: pass rates per roll | features/statistics |
 | `legendary-patrons.png` | Gamelog Config, Legendary Patrons page with a few names on the list | features/legendary-patrons |
 | `integrations.png` | Gamelog Config, Integrations page | integrations |
