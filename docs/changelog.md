@@ -7,7 +7,7 @@ nav_order: 10
 
 Newest first. Update the module in Foundry to get a release, see [Install]({{ '/install.html' | relative_url }}#update). The history of version 2 is in the [CHANGELOG.md](https://github.com/IamWarHead/ddb-game-log/blob/master/CHANGELOG.md) of the repository.
 
-## Version 3.3.0
+## Version 3.4.0
 
 - **Party panel (PRO).** Hit points, temporary hit points, armor class, conditions, death saves, exhaustion and inspiration of the whole party at a glance, live from the actors. Detailed and Compact views; open it with the **Party panel** button by the chat input or **Shift+P**, see [Party panel]({{ '/features/party-panel.html' | relative_url }}).
 - **Party panel settings.** The GM chooses the members (actors linked to D&D Beyond or dnd5e's primary party), their order (by name, by hit points, by initiative during a combat, or dragged), what a click on a member does and what players see of the other characters, by default only their own. **Gamelog Config → Characters → Party panel**.
@@ -18,8 +18,20 @@ Newest first. Update the module in Foundry to get a release, see [Install]({{ '/
 - **Group checks and saves.** The GM asks the party for a save, ability check, skill or initiative with an optional DC; one card shows who passed, failed or still has to roll. D&D Beyond and Foundry rolls attach by themselves, physical dice are typed in, and a second roll is offered as a replacement. Closed requests go into **Statistics → Checks & saves** and into the session recap, see [Group rolls]({{ '/features/party-panel.html' | relative_url }}#group-rolls).
 - **Roll requests in chat and from spells.** A request can post dnd5e's roll request in chat, in the Gamelog card look, whispered to the asked players. The GM's **Ask the party** button under a save on a spell or item card starts a group save with its DC (not with Midi-QoL).
 - **Pop up requests for players.** An optional GM setting opens a window for a player when a request asks for one of their characters, with a button to roll it in Foundry. Requests can close by themselves after 1 minute up to 1 hour.
+- **Concentration desk.** When a concentrating party member takes damage, a row on the GM's panel shows the spell, the DC, the time left and whether the Constitution save is in, rolled on D&D Beyond, in Foundry or typed in. A failed save offers **End concentration**, and with **Pop up requests for players** on the player gets a window to roll it, see [Concentration desk]({{ '/features/party-panel.html' | relative_url }}#concentration-desk).
+- **Saves of a template's targets.** With **Ask the template's targets to save** on in Automatisms (off by default), the targets of a placed template are asked for the card's save and the results preset the damage tray, see [Automatisms]({{ '/features/automatisms.html' | relative_url }}#saves-of-a-templates-targets). **Ask the party** under card saves has its own switch there.
+- **Session recap.** Group checks and saves closed in the session are summed per roll on the recap card and in the Discord embed.
 - Fixed: Gamelog Config starts a page at the top when you pick it from the menu, instead of where the previous page was scrolled.
 - Fixed: the party panel's settings button scrolls Gamelog Config to the Party panel settings also when the window was closed.
+
+## Version 3.3.0
+
+- **Dexterity tiebreaker for initiative.** Equal totals from D&D Beyond no longer tie (8 with Dexterity 14 becomes 8.14). It follows dnd5e's own Dexterity tiebreaker setting by default; **Gamelog Config → Initiative** can also turn it off or use the modifier ÷ 10.
+- **Beyond20.** The GM is warned when a player rolls through the Beyond20 browser extension, which rewrites D&D Beyond's rolls (damage arrives as a custom roll, without damage application or Midi-QoL). The affected characters are also listed in the diagnostics report.
+
+## Version 3.2.1
+
+- Fixed: with Midi-QoL 14, damage and healing rolls that Midi-QoL applies no longer show their roll twice on the card.
 
 ## Version 3.2.0
 

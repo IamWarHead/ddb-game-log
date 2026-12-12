@@ -19,7 +19,7 @@ This feature is experimental. It works, but it may change or break in any releas
 
 Relayed D&D Beyond rolls can drive the usual dnd5e follow-ups, so you do not click everything twice: once on D&D Beyond and once in Foundry.
 
-Everything here is **off by default**. The switches are in **Gamelog Config → Rolls & cards → Automatisms**, one per feature, so you can turn on only what you want.
+Everything here is **off by default**, except **Ask the party** (see [Ask the party from a spell or item]({{ '/features/party-panel.html' | relative_url }}#ask-the-party)). The switches are in **Gamelog Config → Rolls & cards → Automatisms**, one per feature, so you can turn on only what you want.
 
 ## Spell area templates
 
@@ -33,6 +33,16 @@ The first roll of a spell or ability with an area (Fireball, Breath Weapon) open
 
 {: .note }
 Spells with **no roll at all** (Bless, Web, Shield of Faith) send nothing to the game log, so no card and no template. There is nothing to key off — this is how D&D Beyond works, not a bug.
+
+## Saves of a template's targets
+
+With **Ask the template's targets to save** on (off by default), the targets a placed template sets on a card are asked for the card's saving throw:
+
+- **Party members** get a [group save]({{ '/features/party-panel.html' | relative_url }}#group-rolls) with the card's DC, and dnd5e's own request when the player pop-up does not reach them.
+- **Monsters and NPCs** (targets without a player) follow **Saves of targets without a player**: **Rolled by the GM's browser** (a GM-only roll on a Gamelog card, hidden from players with **Hide private rolls**) or **Request for the GM to roll**.
+- Each result, rolled on D&D Beyond or in Foundry, presets that target's multiplier on the damage tray: half or none on a success, by the spell. The GM can still change it.
+
+Not while Midi-QoL handles saves.
 
 ## Apply activity effects
 

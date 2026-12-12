@@ -230,6 +230,7 @@ When a party member who is concentrating on a spell takes damage, a row appears 
 | Name · concentrating on Bless | The character and the spell. Hover it for the damage taken |
 | DC | Half the damage, at least 10 and at most 30, or dnd5e's own DC for the actor |
 | Total | The save's total and where it came from (D&D Beyond, Foundry or typed); hover it for the d20 and the modifier. **awaiting save** until it is in |
+| Time left | How long the concentration still lasts, for example "9 rounds", from Foundry's own duration of the concentration effect. It counts down outside combat too, and is left out when the effect has no duration |
 | ✓ / ✗ | **Kept concentration** or **Lost concentration** |
 
 Every hit is its own save, as in the rules: two hits add two rows. The next Constitution save of that character fills the oldest open row; a save rolled up to 30 seconds before the damage arrived counts too, as D&D Beyond can sync the hit points later than the roll. A save fills one row only. With advantage or disadvantage the kept die counts.
