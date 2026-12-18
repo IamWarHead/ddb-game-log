@@ -26,8 +26,8 @@ Newest first. Update the module in Foundry to get a release, see [Install]({{ '/
 
 ## Version 3.3.0
 
-- **Dexterity tiebreaker for initiative.** Equal totals from D&D Beyond no longer tie (8 with Dexterity 14 becomes 8.14). It follows dnd5e's own Dexterity tiebreaker setting by default; **Gamelog Config → Initiative** can also turn it off or use the modifier ÷ 10.
-- **Beyond20.** The GM is warned when a player rolls through the Beyond20 browser extension, which rewrites D&D Beyond's rolls (damage arrives as a custom roll, without damage application or Midi-QoL). The affected characters are also listed in the diagnostics report.
+- **Dexterity tiebreaker for initiative.** Equal totals from D&D Beyond no longer tie (8 with Dexterity 14 becomes 8.14). It follows dnd5e's own Dexterity tiebreaker setting by default; **Gamelog Config → Characters → Initiative** can also turn it off or use the modifier ÷ 10, see [Dexterity tiebreaker]({{ '/features/character-linking.html' | relative_url }}#dexterity-tiebreaker).
+- **Beyond20.** The GM is warned when a player rolls through the Beyond20 browser extension, which rewrites D&D Beyond's rolls (damage arrives as a custom roll, without damage application or Midi-QoL). The affected characters are also listed in the diagnostics report, see [Troubleshooting]({{ '/troubleshooting.html' | relative_url }}#beyond20).
 
 ## Version 3.2.1
 
