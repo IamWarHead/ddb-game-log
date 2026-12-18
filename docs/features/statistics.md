@@ -1,7 +1,7 @@
 ---
 title: Statistics (experimental)
 parent: Features
-nav_order: 8
+nav_order: 9
 ---
 
 # Statistics (experimental)
@@ -48,6 +48,10 @@ Charts have a y axis, and hovering a bar or a data point shows its exact value. 
 - **Checks & saves** (PRO): rolls by type, skills, ability checks and saving throws by ability, for the whole party or one character. Each table has a **Luck** column and a luck chart, see [Luck](#luck).
 
 {% include screenshot.html src="statistics-checks.png" alt="The Checks & saves tab" %}
+
+**Group checks and saves** (PRO): a section of its own lists the group rolls the GM closed with the [party panel]({{ '/features/party-panel.html' | relative_url }}#group-rolls), per roll: how many characters passed or failed against the DC, and the group checks won, for all sessions of the campaign and for the latest one. The selectors above do not apply to it. Only the GM sees it.
+
+{% include screenshot.html src="statistics-group-rolls.png" alt="The Group checks and saves section: pass rates per roll" %}
 
 - **Combat** (PRO): attacks, damage, healing and death saves, per character and for the party. Counts are shown by default; switch on **Show percentages** in Settings to add shares of the attack rolls.
 
@@ -97,6 +101,8 @@ Monsters and other players' private rolls never show.
 
 {% include screenshot.html src="statistics-player.png" alt="The player's own statistics window" %}
 
+The window has the party panel's slim title bar with the tabs under it: drag the bar to move it, drag the grip in the bottom-right corner to resize it, and click **✕** to close it. The [party panel]({{ '/features/party-panel.html' | relative_url }})'s **Session stats** button opens it on the **Sessions** tab.
+
 It runs on the GM's PRO membership, players do not need one. Without PRO the button is not shown.
 
 Where a player's numbers come from:
@@ -115,6 +121,7 @@ The latest session as a summary: totals, highlights and the characters.
 - **Post recap to chat** puts a themed card in the chat for the whole table, sent as "DDB Gamelog". Each character gets its own row with labelled values (rolls, d20 average, natural 20s and 1s, damage, healing) that wrap to fit a narrow chat, and empty values are left out.
 - **Post recap to Discord** needs the Discord integration, see [Discord]({{ '/features/discord.html' | relative_url }}). The embed shows the totals as large numbers, the highlights with an emoji each, and the party as an aligned table. It is in English.
 - The Settings tab can post the recap by itself when a session ends: after a **3-hour pause without rolls**, or when you use **Start** under **Current session**. After a pause only the GM browser that relays the rolls posts (so a table with several GMs gets one post), only for a session that ended in the last 24 hours, and only with at least 5 public rolls. Each session is posted once.
+- The recap also sums the group checks and saves closed in the session, per roll: how often it was asked, how many passed and failed, and the group checks won. It shows no DCs or names.
 - **Name luck awards in the recap** (PRO, off by default) adds the session's luckiest and toughest dice and hot and cold streaks to the chat card and the Discord embed. The whole table sees them, so they are opt-in.
 
 Only **public rolls** are included, so private rolls never appear.

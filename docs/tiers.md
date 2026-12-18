@@ -38,6 +38,7 @@ In Foundry, **Compare the plans** on the **Connection** page of Gamelog Config s
 | Rolls made with the Avrae Discord bot (experimental) | PRO |
 | Live character and condition updates | PRO |
 | Apply damage and healing from cards | PRO |
+| Party panel and on-screen strip, following the combat tracker | PRO |
 | Automatisms: spell templates, effect tray and usage buttons on cards (experimental) | PRO |
 | Statistics: monsters, checks, combat, luck, charts, awards, history, export, import, session recap, player view | PRO |
 | Dice So Nice, JB2A + Automated Animations | PRO |

@@ -15,6 +15,7 @@ Each page states the membership tier it needs. The full list is on the [Tiers]({
 | [Card look]({{ '/features/card-look.html' | relative_url }}) | Basic |
 | [Character linking]({{ '/features/character-linking.html' | relative_url }}) | Free, automatic linking in Basic |
 | [Character sync]({{ '/features/character-sync.html' | relative_url }}) | PRO |
+| [Party panel]({{ '/features/party-panel.html' | relative_url }}) | PRO |
 | [Discord]({{ '/features/discord.html' | relative_url }}) | PRO |
 | [Combat tracker (experimental)]({{ '/features/combat-tracker.html' | relative_url }}) | PRO |
 | [Automatisms (experimental)]({{ '/features/automatisms.html' | relative_url }}) | PRO |

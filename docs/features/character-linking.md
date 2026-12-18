@@ -33,14 +33,26 @@ Actors imported with [ddb-importer]({{ '/integrations.html' | relative_url }}#dd
 
 ## Initiative tracking (Free)
 
-When someone rolls initiative on D&D Beyond, Gamelog writes that result onto the linked actor's combatant in the current Foundry combat. It fills a combatant that has no initiative yet, and asks before replacing one that already has a value. Both can be changed on the **Characters** page.
+When someone rolls initiative on D&D Beyond, Gamelog writes that result onto the linked actor's combatant in the current Foundry combat. It fills a combatant that has no initiative yet, and asks before replacing one that already has a value. The settings are in **Gamelog Config → Characters → Initiative**.
 
 | Setting | What it does | Default |
 | --- | --- | --- |
 | Track initiative in combat | An initiative roll from D&D Beyond sets the mapped actor's initiative in the current combat | On |
 | Ask before replacing initiative | When the combatant already has an initiative, a dialog asks before overwriting it. Off means it is replaced silently | On |
+| Dexterity tiebreaker | Adds the Dexterity to the D&D Beyond total so equal rolls do not tie, see [below](#dexterity-tiebreaker) | As dnd5e's own setting |
 
 While a D&D Beyond encounter is loaded in the [combat tracker]({{ '/features/combat-tracker.html' | relative_url }}), initiative comes from that encounter instead, and these settings are switched off.
+
+### Dexterity tiebreaker {#dexterity-tiebreaker}
+
+D&D Beyond sends whole numbers, so two characters can roll the same initiative. The tiebreaker orders them by Dexterity, taken from the mapped actor.
+
+| Option | Dex 14, roll 8 gives |
+| --- | --- |
+| As dnd5e's own setting (Dexterity tiebreaker) | 8.14 when dnd5e's **Dexterity tiebreaker** system setting is on, otherwise 8 |
+| Off | 8 |
+| Dexterity score ÷ 100 | 8.14 |
+| Dexterity modifier ÷ 10 | 8.2 |
 
 ## Wrong character linked?
 

@@ -1,7 +1,7 @@
 ---
 title: Combat tracker (experimental)
 parent: Features
-nav_order: 6
+nav_order: 7
 ---
 
 # Combat tracker (experimental)
